@@ -18,6 +18,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed5d0c84_ae07ddda",
+        "filename": "BoardConfig8845.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 37184
+      },
+      "writtenOn": "2026-11-06T20:46:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "78d90c18_429d6ea0",
+      "revId": "46c47bd8901daeaf4ba6dad5f84381c0ba0693e1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "842ec16c_b94ecfa4",
@@ -31,6 +49,24 @@
       "writtenOn": "2026-11-06T20:43:09Z",
       "side": 1,
       "message": "Filmgrain only works with AV1 decoder which A55 does not have.",
+      "revId": "46c47bd8901daeaf4ba6dad5f84381c0ba0693e1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03ec0979_15a11f02",
+        "filename": "BoardConfig8845.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 37184
+      },
+      "writtenOn": "2026-11-06T20:46:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "842ec16c_b94ecfa4",
       "revId": "46c47bd8901daeaf4ba6dad5f84381c0ba0693e1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
@@ -52,6 +88,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e884b9d7_6b0a300c",
+        "filename": "BoardConfig8845.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 37184
+      },
+      "writtenOn": "2026-11-06T20:46:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ab6fde64_b30595aa",
+      "revId": "46c47bd8901daeaf4ba6dad5f84381c0ba0693e1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f9b40ff9_30077d1f",
@@ -65,6 +119,24 @@
       "writtenOn": "2026-11-06T20:40:12Z",
       "side": 1,
       "message": "Ditto",
+      "revId": "46c47bd8901daeaf4ba6dad5f84381c0ba0693e1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7071b7af_41c1b7ec",
+        "filename": "BoardConfig8845.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 37184
+      },
+      "writtenOn": "2026-11-06T20:46:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f9b40ff9_30077d1f",
       "revId": "46c47bd8901daeaf4ba6dad5f84381c0ba0693e1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
