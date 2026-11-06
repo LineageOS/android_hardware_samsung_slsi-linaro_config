@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ab6fde64_b30595aa",
+        "filename": "BoardConfig8845.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-11-06T20:42:04Z",
+      "side": 1,
+      "message": "Useless, this is already the default: https://github.com/LineageOS/android_hardware_samsung_slsi-linaro_codec2/blob/9bc54602c24569b9f379a0e56d0da45b4a45635a/filter/postprocess/Exynos_HDR10PlusStatEnc_Filter.cpp#L28",
+      "revId": "46c47bd8901daeaf4ba6dad5f84381c0ba0693e1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f9b40ff9_30077d1f",
         "filename": "BoardConfig8845.mk",
         "patchSetId": 9
