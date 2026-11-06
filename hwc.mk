@@ -14,6 +14,10 @@ $(call soong_config_set_bool,exynos_hwc,USE_LIBHDR_PLUGIN,true)
 $(call soong_config_set,exynos_hwc,libhdr_plugin,$(BOARD_LIBHDR_PLUGIN))
 endif
 
+ifdef BOARD_LIBHDR_META_PLUGIN
+$(call soong_config_set,libhdr,meta_plugin,$(BOARD_LIBHDR_META_PLUGIN))
+endif
+
 ifdef BOARD_LIBHDR10P_META_PLUGIN
 $(call soong_config_set_bool,exynos_hwc,USE_LIBHDR10P_META_PLUGIN,true)
 $(call soong_config_set,exynos_hwc,libhdr10p_meta_plugin,$(BOARD_LIBHDR10P_META_PLUGIN))
