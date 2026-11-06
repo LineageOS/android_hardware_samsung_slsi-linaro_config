@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "842ec16c_b94ecfa4",
+        "filename": "BoardConfig8845.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-11-06T20:43:09Z",
+      "side": 1,
+      "message": "Filmgrain only works with AV1 decoder which A55 does not have.",
+      "revId": "46c47bd8901daeaf4ba6dad5f84381c0ba0693e1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ab6fde64_b30595aa",
         "filename": "BoardConfig8845.mk",
         "patchSetId": 9
