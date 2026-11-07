@@ -38,6 +38,10 @@ endif
 endif
 
 
+ifeq ($(BOARD_UNSUPPORT_10BIT), true)
+$(call soong_config_set_bool,openmax,UNSUPPORT_10BIT,true)
+endif
+
 ifeq ($(BOARD_USE_HEVC_HWIP), true)
 $(call soong_config_set_bool,openmax,USE_HEVC_HWIP,true)
 endif
