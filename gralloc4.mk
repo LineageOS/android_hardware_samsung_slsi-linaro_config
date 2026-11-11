@@ -17,6 +17,10 @@ ifeq ($(BOARD_GRALLOC_INIT_AFBC), true)
 $(call soong_config_set_bool,arm_gralloc,gralloc_init_afbc,true)
 endif
 
+ifeq ($(BOARD_GRALLOC_PRODUCT_VENDOR_VERSION), true)
+$(call soong_config_set_bool,arm_gralloc,gralloc_product_vendor_version,true)
+endif
+
 ifeq ($(BOARD_GRALLOC_NO_EXTERNAL_AFBC), true)
 $(call soong_config_set_bool,arm_gralloc,gralloc_arm_no_external_afbc,true)
 endif
