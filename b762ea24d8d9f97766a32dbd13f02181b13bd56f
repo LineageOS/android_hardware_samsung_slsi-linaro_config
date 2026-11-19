@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83e504ab_62fd3c49",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-11-19T14:54:01Z",
+      "side": 1,
+      "message": "Partially revert https://review.lineageos.org/c/LineageOS/android_hardware_samsung_slsi-linaro_config/+/451788 and adapt to your needs in a separate commit",
+      "revId": "b762ea24d8d9f97766a32dbd13f02181b13bd56f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
