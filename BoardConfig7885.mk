@@ -14,7 +14,7 @@
 # limitations under the License.
 #
 
-TARGET_LINUX_KERNEL_VERSION := 4.4
+TARGET_LINUX_KERNEL_VERSION := 5.10
 
 TARGET_SOC_BASE := exynos7885
 
