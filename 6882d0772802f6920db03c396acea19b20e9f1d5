@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c377649_6764d05d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-11-21T20:01:03Z",
+      "side": 1,
+      "message": "We are already partially reverting a commit where we are adding this, let\u0027s squash it.",
+      "revId": "6882d0772802f6920db03c396acea19b20e9f1d5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
