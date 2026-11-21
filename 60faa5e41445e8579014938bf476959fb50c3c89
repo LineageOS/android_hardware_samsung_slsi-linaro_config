@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "299dfd08_46c7a8f0",
+        "filename": "BoardConfig7885.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-11-21T20:05:26Z",
+      "side": 1,
+      "message": "```suggestion\nBOARD_DISABLE_GRALLOC_ION_HANDLE_IMPORT :\u003d true\nBOARD_USES_GRALLOC_7885_WA :\u003d true\n```\nSort those too please",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 34
+      },
+      "revId": "60faa5e41445e8579014938bf476959fb50c3c89",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a98ec9e3_0c8ba7cf",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-11-21T20:05:26Z",
+      "side": 1,
+      "message": "Guard it under if conditions and remove `_if_exists`",
+      "revId": "60faa5e41445e8579014938bf476959fb50c3c89",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
