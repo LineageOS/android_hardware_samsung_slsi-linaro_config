@@ -35,6 +35,42 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b7e6580_f5d544f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:33Z",
+      "side": 1,
+      "message": "reworked 514328 as the adaptation commit per your suggestion, 514326 is unchanged. The 7904 wrapper removal (514580) depends on the device include change (514581), so that one should land last",
+      "parentUuid": "952783a7_2076c229",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b00d681_4d3d4c31",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:33Z",
+      "side": 1,
+      "message": "reworked 514328 as the adaptation commit per your suggestion, 514326 is unchanged. The 7904 wrapper removal (514580) depends on the device include change (514581), so that one should land last",
+      "parentUuid": "b86ff5da_0dcfb1cc",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4b1248e6_99d0a2e5",
@@ -48,6 +84,24 @@
       "writtenOn": "2026-11-21T19:17:05Z",
       "side": 1,
       "message": "SPDX headers?",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be327ebb_2f58739c",
+        "filename": "BoardConfig7885.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:33Z",
+      "side": 1,
+      "message": "Replaced the restored board headers with the repo\u0027s Apache-2.0 SPDX headers",
+      "parentUuid": "4b1248e6_99d0a2e5",
       "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
@@ -71,6 +125,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2ae49a1a_becc8bc7",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:33Z",
+      "side": 1,
+      "message": "Made both gralloc3 options BoardConfig booleans, keeping the existing 7904 defaults",
+      "parentUuid": "0b76f6eb_0d2ebac9",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "865317a1_ebb6bdd6",
         "filename": "gralloc3.mk",
         "patchSetId": 2
@@ -88,6 +160,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "36746f1c_e5d609eb",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:33Z",
+      "side": 1,
+      "message": "Removed the SoC-name filter, the alignment is now exported whenever the board sets it",
+      "parentUuid": "865317a1_ebb6bdd6",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a54a5d23_85cd11f7",
         "filename": "gralloc3.mk",
         "patchSetId": 2
@@ -99,6 +189,24 @@
       "writtenOn": "2026-11-21T19:17:05Z",
       "side": 1,
       "message": "VALIG?",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "027204aa_af6aa02a",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:33Z",
+      "side": 1,
+      "message": "Fixed the reference to BOARD_MFC_CHROMA_VALIGN. Without the device override, gralloc3 now receives 32",
+      "parentUuid": "a54a5d23_85cd11f7",
       "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
