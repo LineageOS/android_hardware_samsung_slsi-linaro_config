@@ -1,0 +1,22 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e37528a6_d43f6198",
+        "filename": "BoardConfig7885.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T23:06:21Z",
+      "side": 1,
+      "message": "Tested both flags enabled in the gralloc libraries on an M20: front/rear camera, photos, video recording/playback and UI scrolling work. PS5 now uses :\u003d true, and 514581 PS2 removes the false overrides.",
+      "parentUuid": "e1ffba5c_abee2180",
+      "revId": "c13229a63d26fd8ccd52de6dc9d28068074e3153",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
