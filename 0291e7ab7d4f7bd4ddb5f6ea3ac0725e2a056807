@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "952783a7_2076c229",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-11-21T19:17:05Z",
+      "side": 1,
+      "message": "Additionally, please remove all dead configs in the mk files.\n\nAnd I don\u0027t see the point of having a 7904 mk if it\u0027s just the same",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b1248e6_99d0a2e5",
+        "filename": "BoardConfig7885.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-11-21T19:17:05Z",
+      "side": 1,
+      "message": "SPDX headers?",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b76f6eb_0d2ebac9",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-11-21T19:17:05Z",
+      "side": 1,
+      "message": "These two should be normal configurables",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "865317a1_ebb6bdd6",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-11-21T19:17:05Z",
+      "side": 1,
+      "message": "Pointless guard?",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a54a5d23_85cd11f7",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-11-21T19:17:05Z",
+      "side": 1,
+      "message": "VALIG?",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
