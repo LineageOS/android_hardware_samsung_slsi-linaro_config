@@ -106,6 +106,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0c1ae25_108822db",
+        "filename": "BoardConfig7885.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:58Z",
+      "side": 1,
+      "message": "Marked as resolved.",
+      "parentUuid": "be327ebb_2f58739c",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0b76f6eb_0d2ebac9",
@@ -137,6 +155,24 @@
       "side": 1,
       "message": "Made both gralloc3 options BoardConfig booleans, keeping the existing 7904 defaults",
       "parentUuid": "0b76f6eb_0d2ebac9",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "804ce998_7002b854",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:58Z",
+      "side": 1,
+      "message": "Marked as resolved.",
+      "parentUuid": "2ae49a1a_becc8bc7",
       "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
@@ -176,6 +212,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f977b246_830bf5dd",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:58Z",
+      "side": 1,
+      "message": "Marked as resolved.",
+      "parentUuid": "36746f1c_e5d609eb",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a54a5d23_85cd11f7",
@@ -207,6 +261,24 @@
       "side": 1,
       "message": "Fixed the reference to BOARD_MFC_CHROMA_VALIGN. Without the device override, gralloc3 now receives 32",
       "parentUuid": "a54a5d23_85cd11f7",
+      "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83bca9af_8f5e81af",
+        "filename": "gralloc3.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:30:58Z",
+      "side": 1,
+      "message": "Marked as resolved.",
+      "parentUuid": "027204aa_af6aa02a",
       "revId": "0291e7ab7d4f7bd4ddb5f6ea3ac0725e2a056807",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
