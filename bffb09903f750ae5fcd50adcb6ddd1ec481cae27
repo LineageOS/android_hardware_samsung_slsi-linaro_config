@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4ce8e31_4b38c040",
+        "filename": "gralloc3.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-11-21T20:48:20Z",
+      "side": 1,
+      "message": "What\u0027s the point of using `strip` here?",
+      "revId": "bffb09903f750ae5fcd50adcb6ddd1ec481cae27",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
