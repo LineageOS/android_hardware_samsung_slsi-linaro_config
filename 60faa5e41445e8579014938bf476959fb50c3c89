@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e1ffba5c_abee2180",
+        "filename": "BoardConfig7885.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-11-21T20:56:59Z",
+      "side": 1,
+      "message": "Nevermind, misread. I don\u0027t see why you would need to override those on 7904 considering that it\u0027s literally the same platform.",
+      "parentUuid": "30cf60e6_d1a906d8",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 34
+      },
+      "revId": "60faa5e41445e8579014938bf476959fb50c3c89",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a98ec9e3_0c8ba7cf",
         "filename": "gralloc3.mk",
         "patchSetId": 2
