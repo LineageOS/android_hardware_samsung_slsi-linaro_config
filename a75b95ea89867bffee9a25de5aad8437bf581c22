@@ -1,0 +1,22 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90a7220a_5a30f74a",
+        "filename": "gralloc3.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 38440
+      },
+      "writtenOn": "2026-11-21T20:56:22Z",
+      "side": 1,
+      "message": "Removed the strip. BOARD_MFC_CHROMA_VALIGN is a plain number set in BoardConfig7885.mk, so there is no whitespace for strip to trim, and nothing else in this file uses it.",
+      "parentUuid": "c4ce8e31_4b38c040",
+      "revId": "a75b95ea89867bffee9a25de5aad8437bf581c22",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
