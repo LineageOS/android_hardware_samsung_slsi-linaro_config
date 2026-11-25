@@ -22,8 +22,8 @@ BOARD_GRALLOC_INIT_AFBC := true
 BOARD_USES_EXYNOS_GRALLOC_VERSION := 4
 
 # HWC
-BOARD_LIBHDR10P_META_PLUGIN ?= //vendor/samsung/s5e8825-common:libhdr10p_meta_plugin_default
-BOARD_LIBHDR_PLUGIN ?= //vendor/samsung/s5e8825-common:libhdr_plugin_exynos8825
+BOARD_LIBHDR_PLUGIN ?= //device/samsung/s5e8825-common:libhdr.s5e8825
+BOARD_USES_DEFAULT_LIBHDR_HEADER := true
 BOARD_USES_DISPLAY_COLOR_INTERFACE := true
 BOARD_USES_VIRTUAL_DISPLAY := true
 HWC_SUPPORT_COLOR_TRANSFORM := true
