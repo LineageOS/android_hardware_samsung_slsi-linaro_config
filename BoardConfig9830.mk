@@ -15,7 +15,6 @@ BOARD_LIBACRYL_G2D9810_HDR_PLUGIN := libacryl_plugin_slsi_hdr10
 
 # Codec2
 BOARD_USE_CSC_FILTER := true
-BOARD_DEC_USE_VIDEO_DECODER_USAGE := true
 
 # Gralloc
 BOARD_GPU_SUPPORT_AFBC_BASIC := true
