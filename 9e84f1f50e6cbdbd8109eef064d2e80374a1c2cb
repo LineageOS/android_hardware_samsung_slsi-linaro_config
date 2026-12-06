@@ -16,6 +16,24 @@
       "message": "I assume this replaces 517593.",
       "revId": "9e84f1f50e6cbdbd8109eef064d2e80374a1c2cb",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acee6f65_ac633d90",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-06T22:25:11Z",
+      "side": 1,
+      "message": "Yes, abandoned it. The assumption that !\u003d samsung would support it wasn\u0027t right it seems.",
+      "parentUuid": "734b26a8_aa051366",
+      "revId": "9e84f1f50e6cbdbd8109eef064d2e80374a1c2cb",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
