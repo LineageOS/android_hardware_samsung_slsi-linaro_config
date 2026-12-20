@@ -33,6 +33,40 @@
       "message": "Set this in your tree instead?",
       "revId": "48553792575505a774c69f4abee92c1fb4a322f3",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cd14d6a_1beaf589",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-12-20T13:08:21Z",
+      "side": 1,
+      "message": "Doesn\u0027t 2100 use libdqeInterface instead?",
+      "revId": "48553792575505a774c69f4abee92c1fb4a322f3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9b865c5d_d3f21d91",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 35850
+      },
+      "writtenOn": "2026-12-20T13:08:21Z",
+      "side": 1,
+      "message": "Why?",
+      "revId": "48553792575505a774c69f4abee92c1fb4a322f3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
