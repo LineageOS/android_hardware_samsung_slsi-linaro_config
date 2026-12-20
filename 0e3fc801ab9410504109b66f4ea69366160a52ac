@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1fc461b_2c6dfbf7",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-20T19:54:32Z",
+      "side": 1,
+      "message": "Unused with Codec2 and Gralloc4",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "883282c9_9c48bcc7",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-20T19:54:32Z",
+      "side": 1,
+      "message": "Unused with Gralloc4",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 38
+      },
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bdf0292_fb48e028",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-20T19:54:32Z",
+      "side": 1,
+      "message": "Not wired up to anything",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69191dff_2b8606dc",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-20T19:54:32Z",
+      "side": 1,
+      "message": "Unused with Codec2",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
