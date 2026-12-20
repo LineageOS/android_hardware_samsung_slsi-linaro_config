@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9eafd2ec_7617e27a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-12-20T20:02:03Z",
+      "side": 1,
+      "message": "I don\u0027t have an exynos devices anymore so I\u0027m leaving it to Extreme and Maja.",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a1fc461b_2c6dfbf7",
