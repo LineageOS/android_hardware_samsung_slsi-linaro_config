@@ -103,6 +103,24 @@
       "parentUuid": "b80ba0b6_f3595d94",
       "revId": "48553792575505a774c69f4abee92c1fb4a322f3",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8981cb2c_efd14962",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 38077
+      },
+      "writtenOn": "2026-12-20T15:05:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b50d7d94_dc85a118",
+      "revId": "48553792575505a774c69f4abee92c1fb4a322f3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
