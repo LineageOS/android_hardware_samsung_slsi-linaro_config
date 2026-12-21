@@ -53,6 +53,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "797f6f65_b3478dd6",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-21T05:14:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ef09d9c_d0b745e5",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "883282c9_9c48bcc7",
@@ -147,6 +165,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b35b672_5fc26cd9",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-21T05:14:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f752c073_7bdc17d0",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "69191dff_2b8606dc",
@@ -178,6 +214,24 @@
       "side": 1,
       "message": "Confirmed, it\u0027s only used by openmax",
       "parentUuid": "69191dff_2b8606dc",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cb9154e_6bc5e1a3",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-21T05:14:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f309a4c2_280a5d41",
       "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
