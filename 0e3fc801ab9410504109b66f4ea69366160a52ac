@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5ef09d9c_d0b745e5",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 38077
+      },
+      "writtenOn": "2026-12-21T00:24:37Z",
+      "side": 1,
+      "message": "Ya, it\u0027s hardcoded to 64 in gralloc4",
+      "parentUuid": "a1fc461b_2c6dfbf7",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "883282c9_9c48bcc7",
         "filename": "BoardConfig2100.mk",
         "patchSetId": 3
@@ -77,6 +95,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3bf66cb2_69b1657a",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 38077
+      },
+      "writtenOn": "2026-12-21T00:24:37Z",
+      "side": 1,
+      "message": "Sould we drop it from the other Socs too?",
+      "parentUuid": "4bdf0292_fb48e028",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "69191dff_2b8606dc",
         "filename": "BoardConfig2100.mk",
         "patchSetId": 3
@@ -88,6 +124,24 @@
       "writtenOn": "2026-12-20T19:54:32Z",
       "side": 1,
       "message": "Unused with Codec2",
+      "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f309a4c2_280a5d41",
+        "filename": "BoardConfig2100.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 38077
+      },
+      "writtenOn": "2026-12-21T00:24:37Z",
+      "side": 1,
+      "message": "Confirmed, it\u0027s only used by openmax",
+      "parentUuid": "69191dff_2b8606dc",
       "revId": "0e3fc801ab9410504109b66f4ea69366160a52ac",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
