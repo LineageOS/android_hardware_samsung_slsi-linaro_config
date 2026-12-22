@@ -71,5 +71,10 @@ ifneq ($(BOARD_SBWC_WRAPPER_PRIORITY),)
 $(call soong_config_set,sbwcwrapper,sbwcwrapper_priority,$(BOARD_SBWC_WRAPPER_PRIORITY))
 endif
 
+# libcsc
+ifneq ($(BOARD_DEFAULT_CSC_HW_SCALER),)
+$(call soong_config_set,libcsc,DEFAULT_CSC_HW,$(BOARD_DEFAULT_CSC_HW_SCALER))
+endif
+
 include hardware/samsung_slsi-linaro/config/hwc.mk
 include hardware/samsung_slsi-linaro/config/openmax.mk
