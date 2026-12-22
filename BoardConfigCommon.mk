@@ -44,6 +44,11 @@ $(call soong_config_set,arm_gralloc,gralloc_version,four_sgr)
 include hardware/samsung_slsi-linaro/config/sgpu_gralloc.mk
 endif
 
+# libcsc
+ifneq ($(BOARD_DEFAULT_CSC_HW_SCALER),)
+$(call soong_config_set,libcsc,DEFAULT_CSC_HW,$(BOARD_DEFAULT_CSC_HW_SCALER))
+endif
+
 # libexynosscaler
 ifeq ($(BOARD_USES_SCALER_M2M1SHOT), true)
 $(call soong_config_set_bool,libexynosscaler,SCALER_USE_M2M1SHOT,true)
