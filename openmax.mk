@@ -246,3 +246,8 @@ endif
 ifeq ($(BOARD_UNSUPPORT_10BIT), true)
 $(call soong_config_set_bool,openmax,UNSUPPORT_10BIT,true)
 endif
+
+# libcsc
+ifneq ($(BOARD_DEFAULT_CSC_HW_SCALER),)
+$(call soong_config_set,libcsc,DEFAULT_CSC_HW,$(BOARD_DEFAULT_CSC_HW_SCALER))
+endif
