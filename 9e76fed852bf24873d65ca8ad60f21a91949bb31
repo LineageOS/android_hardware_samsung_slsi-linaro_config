@@ -33,6 +33,41 @@
       "message": "This change affects 9610. We need a V+ on that particular platform, since it affects shipping devices.",
       "revId": "9e76fed852bf24873d65ca8ad60f21a91949bb31",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "693c5c5f_0f603961",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-24T16:51:59Z",
+      "side": 1,
+      "message": "won\u0027t be till Jan 3rd, but can flash a build so it\u0027s ready when I get home.",
+      "parentUuid": "60ce080c_366f969a",
+      "revId": "9e76fed852bf24873d65ca8ad60f21a91949bb31",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aef02a9c_68195452",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-24T16:51:59Z",
+      "side": 1,
+      "message": "I won\u0027t be able to V",
+      "revId": "9e76fed852bf24873d65ca8ad60f21a91949bb31",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
