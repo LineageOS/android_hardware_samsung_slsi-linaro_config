@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed8c3ffc_1d0adb9e",
+        "filename": "BoardConfigCommon.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-26T14:48:06Z",
+      "side": 1,
+      "message": "At this point, sort based on section names.",
+      "revId": "c22d8b92031009cc2916e573e2048fa46a87c1a9",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
